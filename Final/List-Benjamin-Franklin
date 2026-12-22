@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Benjamin Franklin — 13 Vertus</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      padding: 60px 20px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Arial Black", Helvetica, sans-serif;
+      text-align: center;
+    }
+
+    p {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+      color: #666;
+    }
+
+    ol {
+      list-style: none;
+      font-size: clamp(28px, 6vw, 68px);
+      line-height: 0.95;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+    }
+
+    /* Un mot sur deux est gris clair pour créer un rythme optique */
+    li:nth-child(even) {
+      color: #cccccc;
+    }
+
+    li:hover {
+      color: #f7b100;
+    }
+  </style>
+</head>
+<body>
+
+  <p>Benjamin Franklin — Amélioration personnelle &amp; discipline quotidienne</p>
+
+  <ol>
+    <li>01 Tempérance</li>
+    <li>02 Silence</li>
+    <li>03 Ordre</li>
+    <li>04 Résolution</li>
+    <li>05 Frugalité</li>
+    <li>06 Industrie</li>
+    <li>07 Sincérité</li>
+    <li>08 Justice</li>
+    <li>09 Modération</li>
+    <li>10 Propreté</li>
+    <li>11 Tranquillité</li>
+    <li>12 Chasteté</li>
+    <li>13 Humilité</li>
+  </ol>
+
+</body>
+</html>

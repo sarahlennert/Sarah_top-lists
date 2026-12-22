@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ten Principles for Good Design — Dieter Rams</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Helvetica, Arial, sans-serif;
+      background: #83c0b4;
+      color: #111;
+      padding: 40px 20px;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #c9eee7;
+      border: 2px solid #000000;
+    }
+
+    /* Bandeau titre */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 32px;
+      border-bottom: 2px solid #111;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4.5vw, 52px);
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: normal;
+      background: #111;
+      color: #fff;
+      padding: 6px 14px;
+    }
+
+    /* Grille façon tableau graphique */
+    .grid-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+
+    article {
+      position: relative;
+      padding: 28px;
+      border-right: 1px solid #111;
+      border-bottom: 1px solid #111;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      transition: background 0.2s;
+    }
+
+    article:hover {
+      background: #f6f6f2;
+    }
+
+    /* Grand numéro graphique en haut */
+    .num {
+      font-size: 44px;
+      font-weight: bold;
+      line-height: 1;
+      color: #bbb;
+    }
+
+    h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.55;
+      color: #444;
+    }
+
+    /* Le 10e principe en négatif (noir & blanc) */
+    article:last-child {
+      background: #689386;
+      color: #fff;
+    }
+
+    article:last-child .num { color: #000000; }
+    article:last-child p { color: #ccc; }
+  </style>
+</head>
+<body>
+
+  <main>
+    <header>
+      <h1>Ten Principles for Good Design</h1>
+      <h2>Dieter Rams</h2>
+    </header>
+
+    <div class="grid-boxes">
+      <article>
+        <span class="num">01</span>
+        <div>
+          <h3>Good design is innovative</h3>
+          <p>The possibilities for progression are not, by any means, exhausted. Technological development is always offering new opportunities for original designs. But imaginative design always develops in tandem with improving technology, and can never be an end in itself.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">02</span>
+        <div>
+          <h3>Good design makes a product useful</h3>
+          <p>A product is bought to be used. It has to satisfy not only functional, but also psychological and aesthetic criteria. Good design emphasizes the usefulness of a product whilst disregarding anything that could detract from it.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">03</span>
+        <div>
+          <h3>Good design is aesthetic</h3>
+          <p>The aesthetic quality of a product is integral to its usefulness because products are used every day and have an effect on people and their well-being. Only well-executed objects can be beautiful.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">04</span>
+        <div>
+          <h3>Good design makes a product understandable</h3>
+          <p>It clarifies the product’s structure. Better still, it can make the product clearly express its function by making use of the user’s intuition. At best, it is self-explanatory.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">05</span>
+        <div>
+          <h3>Good design is unobtrusive</h3>
+          <p>Products fulfilling a purpose are like tools. They are neither decorative objects nor works of art. Their design should therefore be both neutral and restrained, to leave room for the user’s self-expression.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">06</span>
+        <div>
+          <h3>Good design is honest</h3>
+          <p>It does not make a product appear more innovative, powerful or valuable than it really is. It does not attempt to manipulate the consumer with promises that cannot be kept.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">07</span>
+        <div>
+          <h3>Good design is long-lasting</h3>
+          <p>It avoids being fashionable and therefore never appears antiquated. Unlike fashionable design, it lasts many years – even in today’s throwaway society.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">08</span>
+        <div>
+          <h3>Good design is thorough down to the last detail</h3>
+          <p>Nothing must be arbitrary or left to chance. Care and accuracy in the design process show respect towards the consumer.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">09</span>
+        <div>
+          <h3>Good design is environmentally friendly</h3>
+          <p>Design makes an important contribution to the preservation of the environment. It conserves resources and minimizes physical and visual pollution throughout the lifecycle of the product.</p>
+        </div>
+      </article>
+
+      <article>
+        <span class="num">10</span>
+        <div>
+          <h3>Good design is as little design as possible</h3>
+          <p>Less, but better. Simple as possible but not simpler. Good design elevates the essential functions of a product.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+</body>
+</html>
